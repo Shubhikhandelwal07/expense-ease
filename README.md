@@ -53,6 +53,32 @@ visitors to explore its features without sharing personal information.
 
 ---
 
+## Application Preview
+
+Explore the interface through four key features of Expense Ease.
+
+| **Home & Onboarding** | **Financial Dashboard** |
+|:---:|:---:|
+| [![Home](./home.png)](./home.png) | [![Dashboard](./dashboard.png)](./dashboard.png) |
+| Guided navigation for first-time users | Income, expenditure and savings analysis |
+
+| **Tax Planning** | **Forecasting & Analytics** |
+|:---:|:---:|
+| [![Tax Planner](./tax.png)](./tax.png) | [![Forecast](./forecast.png)](./forecast.png) |
+| Guided tax estimation and regime comparison | Spending forecasts and model evaluation |
+
+<p align="center">
+  <em>Click any screenshot to view it in full resolution.</em>
+</p>
+
+<p align="center">
+  <a href="https://expense-ease-ca.streamlit.app/">
+    <strong>Explore the Live Application ↗</strong>
+  </a>
+</p>
+
+---
+
 ## Project at a Glance
 
 | Attribute | Details |
