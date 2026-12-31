@@ -1,0 +1,14 @@
+# Put this file at:  .streamlit/config.toml  (next to app.py)
+[theme]
+base = "light"
+primaryColor = "#5746BB"
+backgroundColor = "#F6F7FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#202641"
+greenColor = "#5746BB"
+orangeColor = "#F4B942"
+redColor = "#E8684A"
+violetColor = "#128778"
+
+[browser]
+gatherUsageStats = false

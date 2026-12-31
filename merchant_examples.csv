@@ -1,0 +1,91 @@
+split,merchant,category
+train,Blinkit grocery delivery,Groceries
+train,Zepto fresh produce,Groceries
+train,Bigbasket supermarket,Groceries
+train,Dmart grocery mart,Groceries
+train,Greenbox vegetables,Groceries
+train,Indus milk dairy,Groceries
+train,Dominos pizza,Dining
+train,Swiggy food delivery,Dining
+train,Zomato restaurant,Dining
+train,Bluebean coffee cafe,Dining
+train,Tandoor kitchen dinner,Dining
+train,Moonrise bakery,Dining
+train,Uber cab ride,Transport
+train,Ola taxi booking,Transport
+train,IRCTC train ticket,Transport
+train,Citylink bus pass,Transport
+train,Speedway petrol pump,Transport
+train,Indore metro,Transport
+train,Netflix subscription,Entertainment
+train,Bookmyshow cinema,Entertainment
+train,Hotstar streaming,Entertainment
+train,Spotify music plan,Entertainment
+train,Silverstar movie ticket,Entertainment
+train,Playgrid games,Entertainment
+train,Apollo pharmacy,Health
+train,Pharmeasy medicines,Health
+train,Lotus dental clinic,Health
+train,Sunpath diagnostic lab,Health
+train,Medicore hospital,Health
+train,Wellton medical store,Health
+train,Myntra clothing,Shopping
+train,Flipkart electronics,Shopping
+train,Amazon retail,Shopping
+train,Urbanweave apparel,Shopping
+train,Strider footwear,Shopping
+train,Paperbell stationery,Shopping
+train,Jio mobile recharge,Bills & Utilities
+train,Airtel broadband,Bills & Utilities
+train,Bescom electricity bill,Bills & Utilities
+train,Aquanet water bill,Bills & Utilities
+train,Flameco cooking gas,Bills & Utilities
+train,Lightwire internet,Bills & Utilities
+train,Adobe software license,Work Expenses
+train,Canva design tools,Work Expenses
+train,Figma team plan,Work Expenses
+train,Deskview coworking,Work Expenses
+train,AWS cloud hosting,Work Expenses
+train,Inkline office supplies,Work Expenses
+train,Oakview house rent,Rent
+train,Maple hostel fees,Rent
+train,Rivergate landlord,Rent
+train,Hillview monthly tenancy,Rent
+train,Nestroom apartment lease,Rent
+train,Juniper flat rent,Rent
+train,Indexline mutual fund,Investments
+train,Marketlane equity SIP,Investments
+train,Fortisave fixed deposit,Investments
+train,Futureleaf pension NPS,Investments
+train,Springvault PPF,Investments
+train,Capitaltree stock purchase,Investments
+test,Sunbasket grocery,Groceries
+test,Madhur dairy,Groceries
+test,Harvest fruit stall,Groceries
+test,Brewroom coffee,Dining
+test,Firestone pizza,Dining
+test,Bombay sandwich,Dining
+test,Quickgo taxi,Transport
+test,Skylink bus ticket,Transport
+test,Airwing flights,Transport
+test,Rainbow cinema,Entertainment
+test,Soundbox music,Entertainment
+test,Localpass concert,Entertainment
+test,Citycare pharmacy,Health
+test,Harbor dental,Health
+test,Healing hands physio,Health
+test,Rosefield clothing,Shopping
+test,Sparkwave electronics,Shopping
+test,Opal jewellery,Shopping
+test,Fastweb broadband,Bills & Utilities
+test,Brightgrid electricity,Bills & Utilities
+test,Westline phone bill,Bills & Utilities
+test,Cloudpeak hosting,Work Expenses
+test,Worknest coworking,Work Expenses
+test,Byteworks developer tools,Work Expenses
+test,Orchid house rent,Rent
+test,Westpark hostel,Rent
+test,Stayspace housing,Rent
+test,Brightpath mutual fund,Investments
+test,Steadygrowth fixed deposit,Investments
+test,Goldnest bonds,Investments

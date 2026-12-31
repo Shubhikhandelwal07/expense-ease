@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Expense Ease | Start dashboard",
+      "type": "debugpy", "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "app.py", "--server.address", "localhost", "--server.port", "8517"],
+      "cwd": "${workspaceFolder}", "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Expense Ease | Test category rules",
+      "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/practice.py",
+      "console": "integratedTerminal", "cwd": "${workspaceFolder}"
+    }
+  ]
+}
